@@ -1,0 +1,3 @@
+The main reason a capstone client would want to use a private repository rather than a public one is to project their intellectual property. Since a public repository makes the code available for everyone, this option is not recommended if the client wants to keep it secret.
+
+Public repos are recommended for open source projects, such as NestJS, as the main purpose of those projects is to have developers volunteering to improve its codebase.
